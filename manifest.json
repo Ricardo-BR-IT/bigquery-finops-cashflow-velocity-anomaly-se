@@ -1,0 +1,32 @@
+{
+  "slug": "bigquery-finops-cashflow-velocity-anomaly-se",
+  "name": "BigQuery FinOps Cashflow Velocity & Anomaly Sentinel",
+  "platform": "bigquery_data",
+  "niche": "Google Cloud BigQuery AI/ML & Executive BI • FinOps & Treasury Intelligence",
+  "pitch_summary": "Leverages TimesFM 2.0 to forecast 90-day cashflow liquidity while identifying hidden margin erosion across Stripe, Asaas, and Bling via automated BQML anomaly detection. Reduces treasury reconciliation overhead by 85% and prevents liquidity gaps through predictive payout-to-settlement latency modeling.",
+  "price_display": "R$ 299,90/mês",
+  "actions": [
+    "forecast_liquidity_velocity",
+    "detect_payout_anomaly_patterns",
+    "generate_executive_margin_scorecard"
+  ],
+  "sample_payload": {
+    "lookback_days": 180,
+    "forecast_horizon_days": 90,
+    "confidence_interval": 0.95,
+    "currency_code": "BRL",
+    "enable_anomaly_alerting": true,
+    "gateway_sources": [
+      "stripe",
+      "asaas",
+      "bling"
+    ],
+    "target_kpi": "net_cash_position"
+  },
+  "scopes": [
+    "https://www.googleapis.com/auth/bigquery",
+    "https://www.googleapis.com/auth/cloud-platform",
+    "https://www.googleapis.com/auth/prediction"
+  ],
+  "payment_url": "https://buy.stripe.com/bJe28t3ZT1dMe8A6g39N12r"
+}
